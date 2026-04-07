@@ -1,0 +1,6 @@
+{
+  "statusLine": {
+    "type": "command",
+    "command": "cat > /dev/null; echo \"$(pwd) | $(git rev-parse --abbrev-ref HEAD 2>/dev/null)\""
+  }
+}
