@@ -38,6 +38,17 @@ add-statusline.bat
 bash add-statusline.sh
 ```
 
+## Or Do It Yourself
+
+If you prefer not to run the scripts, you can manually add the following to your `settings.json` (either `~/.claude/settings.json` for global or `.claude/settings.json` for per-project):
+
+```json
+"statusLine": {
+  "type": "command",
+  "command": "cat > /dev/null; echo \"$(pwd) | $(git rev-parse --abbrev-ref HEAD 2>/dev/null)\""
+}
+```
+
 ## Notes
 
 - If `settings.json` already exists with other settings, they are preserved.
